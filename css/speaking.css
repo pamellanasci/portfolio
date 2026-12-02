@@ -1,0 +1,165 @@
+/* ORATÓRIA E WORKSHOPS */
+
+.speaking-section {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 24px;
+  gap: 40px;
+  background-color: var(--background-primary-color);
+}
+
+/* APRESENTAÇÃO */
+
+.speaking-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.speaking-content h1 {
+  color: var(--text-quaternary-color);
+  font-size: 32px;
+  font-weight: var(--title-weight);
+}
+
+.speaking-content p {
+  color: var(--text-quaternary-color);
+  font-size: 18px;
+  line-height: 1.8;
+  font-weight: var(--text-weight);
+}
+
+/* GALERIA */
+
+.speaking-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.speaking-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: var(--background-tertiary-color);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+/* IMAGENS */
+
+.speaking-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.speaking-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.speaking-img img:hover {
+  transform: scale(1.04);
+}
+
+/* INFORMAÇÕES DOS CARDS */
+
+.speaking-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.speaking-item-content h2 {
+  color: var(--text-quaternary-color);
+  font-size: 24px;
+  font-weight: var(--title-weight);
+}
+
+/* INSTITUIÇÃO OU EVENTO */
+
+.speaking-event {
+  color: var(--text-primary-color);
+  font-size: 15px;
+  font-weight: var(--menu-text-weight);
+}
+
+/* DESCRIÇÃO DOS EVENTOS */
+
+.speaking-item-content p:not(.speaking-event) {
+  color: var(--text-primary-color);
+  font-size: 18px;
+  line-height: 1.7;
+  font-weight: var(--text-weight);
+  text-align: justify;
+}
+
+/* TABLET */
+
+@media screen and (min-width: 768px) {
+  .speaking-section {
+    padding: 60px 48px;
+    gap: 48px;
+  }
+
+  .speaking-content h1 {
+    font-size: 40px;
+  }
+
+  .speaking-content p {
+    font-size: 19px;
+  }
+
+  .speaking-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+  }
+
+  .speaking-item-content h2 {
+    font-size: 24px;
+  }
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 1024px) {
+  .speaking-section {
+    padding: 80px 64px;
+    gap: 64px;
+  }
+
+  .speaking-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .speaking-item-content h2 {
+    font-size: 30px;
+  }
+
+  .speaking-item-content p:not(.speaking-event) {
+    font-size: 22px;
+  }
+}
+
+/* TELAS GRANDES */
+
+@media screen and (min-width: 1440px) {
+  .speaking-section {
+    padding: 100px 120px;
+  }
+
+  .speaking-gallery {
+    gap: 24px;
+  }
+}

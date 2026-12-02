@@ -1,11 +1,140 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <title>Pam Nascimento</title>
+  </head>
+
+  <body>
+    <!-- Cabeçalho -->
+    <header class="main-header">
+      <a class="logo" href="index.html" title="Voltar para a página inicial">
+        <img src="img/logo.png" alt="Logo PN" />
+      </a>
+
+      <div class="navigation-menu">
+        <label for="menu">
+          <img src="img/menu.png" alt="Ícone do menu" />
+        </label>
+
+        <input type="checkbox" id="menu" hidden />
+
+        <nav>
+          <ul class="list-links">
+            <li>
+              <a href="sobre.html" title="Acessar sobre">Sobre</a>
+            </li>
+
+            <li>
+              <a href="minhajornada.html" title="Acessar minha jornada">
+                Minha Jornada
+              </a>
+            </li>
+
+            <li>
+              <a href="projetos.html" title="Acessar projetos">Projetos</a>
+            </li>
+
+            <li>
+              <a href="contato.html" title="Acessar contato">Contato</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+      <section class="hero">
+        <div class="hero-image">
+          <img src="img/pam.jpeg" alt="Foto de Pam Nascimento" />
+        </div>
+
+        <div class="hero-content">
+          <h1>Olá, eu sou a Pam!</h1>
+
+          <p>
+            Sou profissional da educação, apaixonada por criatividade e
+            tecnologia, e adoro desenvolver projetos e experiências que tornam a
+            aprendizagem mais significativa e conectada às possibilidades do
+            mundo contemporâneo.
+          </p>
+
+          <a href="minhajornada.html" class="hero-button">
+            Conheça minha jornada
+          </a>
+        </div>
+      </section>
+
+      <section class="portfolio-section" id="portfolio">
+        <h2>
+          Especialista em tecnologia, programação, robótica, cultura maker e
+          STEAM.
+        </h2>
+
+        <div class="portfolio-gallery">
+          <div class="portfolio-item">
+            <img src="img/portfolio1.jpg" alt="Descrição do projeto 1" />
+          </div>
+
+          <div class="portfolio-item">
+            <img src="img/portfolio2.jpg" alt="Descrição do projeto 2" />
+          </div>
+
+          <div class="portfolio-item">
+            <img src="img/portfolio3.jpg" alt="Descrição do projeto 3" />
+          </div>
+        </div>
+
+        <a href="portfolio.html" class="portfolio-button">
+          Veja meu portfólio completo
+        </a>
+      </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+      <div class="social-links">
+        <a
+          href="https://www.linkedin.com/in/pamellanasci"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <i class="bi bi-linkedin"></i>
+        </a>
+
+        <a
+          href="https://github.com/pamellanasci"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <i class="bi bi-github"></i>
+        </a>
+
+        <a
+          href="mailto:nascimento.pamella17@gmail.com"
+          aria-label="Enviar e-mail"
+          title="E-mail"
+        >
+          <i class="bi bi-envelope-fill"></i>
+        </a>
+      </div>
+
+      <p class="footer-copy">© 2026 Pam Nascimento.</p>
+    </footer>
+  </body>
 </html>
