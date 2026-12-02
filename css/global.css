@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-VariableFont_wght.ttf") format("truetype");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -9,17 +9,19 @@
 :root {
   /* Cores */
   --background-primary-color: #d9cfc2;
-  --background-secondary-color: #2f4f4f;
+  --background-secondary-color: #36816c;
   --background-tertiary-color: #b7c4b0;
 
   --text-primary-color: #222222;
   --text-secondary-color: #ffffff;
+  --text-tertiary-color: #ec825b;
+  --text-quaternary-color: #2f4f4f;
 
-  --button-primary-color: #c49a6c;
+  --button-primary-color: #ec825b;
 
   /* Tipografia */
-  --font-primary: "Montserrat", sans-serif;
-  --font-logo: "BreeSerif", serif;
+  --font-primary: "JosefinSans", sans-serif;
+  --font-logo: Georgia, "Times New Roman", serif;
 
   /* Pesos da fonte */
   --title-weight: 700;

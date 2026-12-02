@@ -1,0 +1,162 @@
+/* PROJETOS */
+
+.projects-section {
+  padding: 40px 24px;
+  background-color: var(--background-tertiary-color);
+}
+
+.projects-content {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.projects-content h1 {
+  color: var(--text-quaternary-color);
+  font-size: 32px;
+  font-weight: var(--title-weight);
+}
+
+.projects-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.project-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.project-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* CARDS DE PROJETOS */
+
+.projects-cards-section {
+  padding: 40px 24px;
+  background-color: var(--background-primary-color);
+}
+
+.projects-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.project-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  background-color: var(--background-tertiary-color);
+  border-radius: 8px;
+}
+
+.project-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.project-images img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-card-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.project-card-video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.project-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-item-content h2 {
+  color: var(--text-quaternary-color);
+  font-size: 24px;
+  font-weight: var(--title-weight);
+}
+
+.project-item-content p {
+  color: var(--text-primary-color);
+  font-size: 18px;
+  line-height: 1.7;
+  font-weight: var(--text-weight);
+}
+
+/* TABLET */
+
+@media screen and (min-width: 768px) {
+  .projects-section,
+  .projects-cards-section {
+    padding: 60px 48px;
+  }
+
+  .projects-content h1 {
+    font-size: 40px;
+  }
+
+  .projects-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-images img {
+    height: 200px;
+  }
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 1024px) {
+  .projects-section,
+  .projects-cards-section {
+    padding: 80px 64px;
+  }
+
+  .projects-gallery,
+  .projects-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .project-images img {
+    height: 180px;
+  }
+}
+
+/* TELAS GRANDES */
+
+@media screen and (min-width: 1440px) {
+  .projects-section,
+  .projects-cards-section {
+    padding: 100px 120px;
+  }
+}
