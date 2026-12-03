@@ -1,0 +1,129 @@
+/* CONTATO */
+
+.contact-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 65vh;
+  padding: 70px 24px;
+  background-image: url("../img/banner-mobile.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-content {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+.contact-eyebrow {
+  color: var(--text-quaternary-color);
+  font-size: 12px;
+  font-weight: var(--menu-text-weight);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.contact-content h1 {
+  margin: 18px 0;
+  color: var(--text-quaternary-color);
+  font-size: 32px;
+  font-weight: var(--title-weight);
+  line-height: 1.2;
+}
+
+.contact-content p {
+  max-width: 520px;
+  margin: 0 auto;
+  color: var(--text-primary-color);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--text-quaternary-color);
+  font-size: 17px;
+  font-weight: var(--menu-text-weight);
+  text-decoration: none;
+  border-bottom: 1px solid var(--text-tertiary-color);
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+  color: var(--text-tertiary-color);
+}
+
+.contact-social {
+  margin-top: 65px;
+}
+
+.contact-social h2 {
+  margin-bottom: 22px;
+  color: var(--text-quaternary-color);
+  font-size: 17px;
+  font-weight: var(--title-weight);
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid var(--background-secondary-color);
+  border-radius: 50%;
+  color: var(--background-secondary-color);
+  font-size: 21px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+  background-color: var(--background-secondary-color);
+  color: var(--text-secondary-color);
+}
+
+/* TABLET */
+
+@media (min-width: 768px) {
+  .contact-section {
+    min-height: 70vh;
+    padding: 90px 40px;
+  }
+
+  .contact-content h1 {
+    font-size: 46px;
+  }
+
+  .contact-content p {
+    font-size: 16px;
+  }
+
+  .contact-email {
+    font-size: 19px;
+  }
+}
+
+/* DESKTOP */
+
+@media (min-width: 1024px) {
+  .contact-section {
+    min-height: 75vh;
+    background-image: url("../img/banner-mobile.jpg");
+  }
+
+  .contact-content h1 {
+    font-size: 52px;
+  }
+}
